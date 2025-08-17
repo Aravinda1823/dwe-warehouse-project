@@ -1,0 +1,6 @@
+{
+  "fact_null_keys": 0,
+  "value_out_of_range": 0,
+  "duplicate_pk_rows": 0,
+  "orphan_foreign_keys": 0
+}

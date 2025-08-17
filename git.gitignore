@@ -1,0 +1,4 @@
+# Ignore DuckDB file and Python cache
+warehouse/*.duckdb
+.venv/
+__pycache__/
